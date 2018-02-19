@@ -44,6 +44,8 @@ On Windows, the .cync folder is usually something like **/Users/\<User\>/Documen
 On Unix the folder is **~/.cync**.
 
 ## Plain Mode
+Using cync has advantages even in plain mode. Sometimes a download (a **pull**) may fail midway. For instance, a temporary network glitch. Re-running the same cync command is going to pretty much pick up the download from the same location. Everything already downloaded is processed quickly because there is no need to synchronize it.
+
 Using cync in the plain mode is pretty straightforward. To copy a remote folder locally:
 
     cync pull --plain-onedrive /taxes/taxes2013 .
@@ -55,5 +57,3 @@ To upload a local folder to the cloud:
 To list the content of a remote folder:
 
     cync list --plain-onedrive /
-
-Using cync has advantages even in plain mode. Sometimes a download (a **pull**) may fail midway. For instance, a temporary network glitch. Re-running the same cync command is going to pretty much pick up the download from the same location. Everything already downloaded is processed quickly because there is no need to synchronize it.
