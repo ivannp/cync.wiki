@@ -7,3 +7,5 @@ What are the operations (like **list** and **push**) which cync needs to support
 * remove: deletes a repository item (file or a folder)
 * move: moves an item, combination of copy and remove
 * copy: copies an item from location to another
+
+Not all of these commands are implemented today.
