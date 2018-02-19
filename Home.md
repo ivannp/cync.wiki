@@ -26,3 +26,25 @@ The **--google-drive** option not only provides the root folder (on Google Drive
 
 This will produce a listing of the root Google Drive folder.
 
+The storage types supported by cync are:
+* Google Drive: --google-drive
+* Plain Google Drive: --plain-google-drive
+* OneDrive: --onedrive
+* Plain OneDrive: --plain-onedrive
+* Sftp: --sftp
+* Local storage: --local
+
+There is no plain mode for local folders and for sftp - there is plenty of utilities for that already.
+
+## Plain Mode
+Using cync in the plain mode is pretty straightforward. To copy a remote folder locally:
+
+    cync pull --plain-onedrive /taxes/taxes2013 .
+
+To upload a local folder to the cloud:
+
+    cync push --plain-onedrive taxes/taxes2013 /
+
+To list the content of a remote folder:
+
+    cync list --plain-onedrive /
