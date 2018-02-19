@@ -55,3 +55,5 @@ To upload a local folder to the cloud:
 To list the content of a remote folder:
 
     cync list --plain-onedrive /
+
+Using cync has advantages even in plain mode. Sometimes a download (a **pull**) may fail midway. For instance, a temporary network glitch. Re-running the same cync command is going to pretty much pick up the download from the same location. Everything already downloaded is processed quickly because there is no need to synchronize it.
