@@ -36,6 +36,13 @@ The storage types supported by cync are:
 
 There is no plain mode for local folders and for sftp - there is plenty of utilities for that already.
 
+### Security
+In all examples, the **--key-file** option is used only to initialize the repository. A natural question is how the heck commands like **list** work without a key? The truth is that all commands require the repository definition and the key file. The reason they work without this information is because cync remembers the repository information and the key location into a user controlled folder. The folder is called **.cync** and resides under the user's home folder.
+
+On Windows, the .cync folder is usually something like **/Users/<User>/Documents/.cync**.
+
+On Unix the folder is **~/.cync**.
+
 ## Plain Mode
 Using cync in the plain mode is pretty straightforward. To copy a remote folder locally:
 
