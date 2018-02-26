@@ -1,4 +1,4 @@
-What are the operations (like **list** and **push**) which cync needs to support? Here is a list of the operations which have been considered so far as important:
+What are the operations which a command line utility like cync needs to support? Here is a list of the operations which we have considered so far as important:
 
 * init: creates a cync repository
 * push: synchronizes to the cloud
