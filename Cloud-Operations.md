@@ -8,5 +8,6 @@ What are the operations (like **list** and **push**) which cync needs to support
 * move: moves an item, combination of copy and remove
 * copy: copies an item from location to another
 * mkdir: create a folder
+* verify: checks the repository for problems
 
 Not all of these commands are implemented today.
